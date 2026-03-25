@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrusel Automático</title>
+    <link rel="stylesheet" href="estilocarrusel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <header class="navbar">
+        <div class="nav-container">
+            
+            <nav class="nav-menu">
+            
+        
+            </nav>
+        </div>
+    </header>
+
+    <!-- Carrusel automático -->
+    <div class="carrusel-container">
+        <div class="carrusel-header">
+
+        </div>
+
+        <!-- Carrusel principal -->
+        <div class="carrusel-wrapper">
+            <div class="carrusel-track" id="carruselTrack">
+                <!-- Los elementos se cargarán dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para vista ampliada -->
+    <div id="modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <div class="modal-content" id="modalContent">
+            <!-- Contenido dinámico -->
+        </div>
+    </div>
+
+    <script src="carrusel.js"></script>
+</body>
+</html>
